@@ -1,4 +1,5 @@
 checks
 config/config.php
+.htaccess
 .user.ini
 README.html

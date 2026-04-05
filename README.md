@@ -36,6 +36,8 @@ Linux kernel config files are lighweight. They don't need huge upload limits.
 
 To reduce upload file size create and edit '.user.ini' file. Sample is provided.
 
+If limits not updated after creating '.user.ini' file try to create '.htaccess file'. Sample is also provided. Maybe you use an old PHP version. 
+
 ### Console web-browsers
 
 It's possible to use console web-browsers to run this service.
