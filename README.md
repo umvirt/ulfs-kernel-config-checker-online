@@ -8,6 +8,13 @@ Sample Web-service written in PHP to check Linux kernel config files in browser.
 
 Just upload config file to get check results.
 
+## Demo
+
+Demo instance is available at: 
+
+- [https://umvirt.com/linux/kernelconfigchecker/](https://umvirt.com/linux/kernelconfigchecker/)
+- [http://umvirt.com/linux/kernelconfigchecker/](http://umvirt.com/linux/kernelconfigchecker/)
+
 ## Installation
 
 - Create 'checks' directory
